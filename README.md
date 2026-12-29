@@ -13,6 +13,7 @@
   <a href="https://enfantspauvresheureux.vercel.app"><strong>Open the website</strong></a> ·
   <a href="#store">Store</a> ·
   <a href="#archive">Archive</a> ·
+  <a href="#stores">Stores</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#tools">Tools</a> ·
   <a href="#notice">Notice</a>
@@ -41,6 +42,19 @@ an opera house, an old hotel room. The strips keep moving, and a click opens the
 ![Archive, with one moving strip per season](images/archive.jpg)
 
 ![Fall Winter 2025, in an empty opera house](images/collection.jpg)
+
+## Stores
+
+Four places that do not exist: Paris, Seoul, São Paulo and The Unread Library, a bookstore where no book has
+a title. The clothes in the photos are the pieces of the online store.
+
+![Page of The Unread Library, a dark red room full of books without titles](images/stores.jpg)
+
+<p align="center">
+  <img src="images/store-paris.jpg" alt="Paris store, in a grey apartment with a tall mirror" width="32%">
+  <img src="images/store-seoul.jpg" alt="Seoul store, in black timber with a wall of lit paper" width="32%">
+  <img src="images/store-sao-paulo.jpg" alt="São Paulo store, in dark rosewood and black granite" width="32%">
+</p>
 
 ## On the phone
 
@@ -85,7 +99,7 @@ The code is in a private repository. If you want to see it, [write to me](https:
 
 ## Next
 
-Photos for the four stores and for the two oldest seasons of the Archive.
+Photos for the two oldest seasons of the Archive.
 
 ## Notice
 
