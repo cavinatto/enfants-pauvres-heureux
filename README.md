@@ -54,29 +54,11 @@ an opera house, an old hotel room. The strips keep moving, and a click opens the
 
 The path of a visitor, from the opening page to where the order is kept:
 
-```mermaid
-%%{init: {"theme": "neutral"}}%%
-flowchart LR
-  A[Opening] --> B[Shop]
-  A --> C[Archive]
-  A --> D[Stores]
-  B --> E[Product] --> F[Cart] --> G[Checkout]
-  G --> H{Signed in?}
-  H -->|Yes| I[(Account)]
-  H -->|No| J[This browser]
-```
+![Opening leads to Shop, Archive and Stores. Shop leads to Product, Cart and Checkout. Signed in, the order goes to the account; if not, it stays in this browser](images/flow-visitor.png)
 
 And what runs behind it:
 
-```mermaid
-%%{init: {"theme": "neutral"}}%%
-flowchart LR
-  R[Private repository] -->|each push| V[Vercel]
-  V -->|ready-made pages| N[Browser]
-  N <-->|sign up and log in| S[Supabase Auth]
-  S -->|6-digit code| M[Email]
-  N <-->|own orders only| P[(Supabase database)]
-```
+![Each push to the private repository updates Vercel, which sends the pages to the browser. The browser talks to Supabase Auth, which emails the 6-digit code, and to the Supabase database](images/flow-system.png)
 
 ## Details worth a look
 
