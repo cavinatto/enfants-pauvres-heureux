@@ -36,10 +36,11 @@ choose a size and go through the whole checkout. No card is asked for, and nothi
 
 ## Archive
 
-One collection per season, each with its own place: a drained swimming pool, a cloister at night, a glasshouse,
-an opera house, an old hotel room. The strips keep moving, and a click opens the collection in full screen.
+Seven collections, each with its own place: a drained swimming pool, a cloister at night, a glasshouse, an opera
+house, an old hotel room, a beach in the fog and a school library. The strips keep moving, and a click opens the
+collection in full screen.
 
-![Archive, with one moving strip per season](images/archive.jpg)
+![Archive, with one moving strip per collection](images/archive.jpg)
 
 ![Fall Winter 2025, in an empty opera house](images/collection.jpg)
 
@@ -96,10 +97,6 @@ And what runs behind it:
 | Images | Google Gemini |
 
 The code is in a private repository. If you want to see it, [write to me](https://github.com/cavinatto).
-
-## Next
-
-Photos for the two oldest seasons of the Archive.
 
 ## Notice
 
