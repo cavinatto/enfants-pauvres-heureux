@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://enfants-pauvres-heureux.vercel.app"><strong>Open the website</strong></a> ·
+  <a href="https://enfantspauvresheureux.vercel.app"><strong>Open the website</strong></a> ·
   <a href="#store">Store</a> ·
   <a href="#archive">Archive</a> ·
   <a href="#how-it-works">How it works</a> ·
